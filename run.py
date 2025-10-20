@@ -2,8 +2,7 @@ import argparse
 import os
 import random
 import sys
-
-#add SMRHTTT
+#set topo
 
 import numpy as np
 import setproctitle
